@@ -1,0 +1,10 @@
+{
+  "name": "chlstack",
+  "displayName": "CHL Stack",
+  "description": "Cursor Plugin for CHL's stack.",
+  "version": "1.0.0",
+  "author": { "name": "LamHo220" },
+	"skills": "./skills/",
+  "mcpServers": "./mcp_config.json",
+  "rules": "./rules/"
+}

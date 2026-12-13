@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "git": {
+      "command": "uvx",
+      "args": ["mcp-server-git"],
+      "env": {}
+    },
+    "sculta": {
+      "command": "npx",
+      "args": ["-y", "-p", "sculta-3d", "sculta-mcp"]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "CHL",
+  "owner": {
+    "name": "LamHo220"
+  },
+  "plugins": [
+    {
+      "name": "CHL Stack",
+      "source": "./",
+      "description": "Cursor Plugin for CHL's stack."
+    }
+  ]
+}

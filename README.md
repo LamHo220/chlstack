@@ -6,7 +6,7 @@ My personal stack for daily work. Dont ask for Claude or Codex support, Hong Kon
 
 ## Install
 
-- Antigravity: agy install https://github.com/LamHo220/stack
+- Antigravity: agy install https://github.com/LamHo220/chlstack
 - Cursor (Grok Build): In `Customize -> Plugins`, Add plugin from github repository
 
 ## References

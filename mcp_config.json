@@ -8,6 +8,12 @@
     "sculta": {
       "command": "npx",
       "args": ["-y", "-p", "sculta-3d", "sculta-mcp"]
+    },
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest"
+      ]
     }
   }
 }

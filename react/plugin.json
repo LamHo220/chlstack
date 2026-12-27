@@ -1,0 +1,9 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "chlstack-react",
+  "displayName": "CHL Stack - React.js",
+  "version": "1.0.0",
+  "description": "CHL's stack for React.js.",
+  "suggestedPrompts": [
+  ]
+}

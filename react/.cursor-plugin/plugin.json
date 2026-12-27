@@ -1,0 +1,10 @@
+{
+  "name": "chlstack-react",
+  "displayName": "CHL Stack - React.js",
+  "description": "CHL's stack for React.js.",
+  "version": "1.0.0",
+  "author": { "name": "LamHo220" },
+	"skills": "./skills/",
+  "mcpServers": "./mcp_config.json",
+  "rules": "./rules/"
+}

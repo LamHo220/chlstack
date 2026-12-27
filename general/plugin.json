@@ -1,0 +1,9 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "chlstack-general",
+  "displayName": "CHL Stack - General",
+  "version": "1.0.0",
+  "description": "CHL's stack for general coding.",
+  "suggestedPrompts": [
+  ]
+}

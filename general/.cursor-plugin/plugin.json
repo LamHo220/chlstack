@@ -1,0 +1,10 @@
+{
+  "name": "chlstack-general",
+  "displayName": "CHL Stack - General",
+  "description": "CHL's stack for general coding.",
+  "version": "1.0.0",
+  "author": { "name": "LamHo220" },
+	"skills": "./skills/",
+  "mcpServers": "./mcp_config.json",
+  "rules": "./rules/"
+}

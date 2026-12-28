@@ -10,9 +10,9 @@
       "description": "CHL's stack for general coding."
     },
     {
-      "name": "CHL Stack - Game",
-      "source": "game",
-      "description": "CHL's stack for game development."
+      "name": "CHL Stack - React.js",
+      "source": "react",
+      "description": "CHL's stack for React.js."
     }
   ]
 }

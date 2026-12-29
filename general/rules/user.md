@@ -1,5 +1,6 @@
 ---
-trigger: always_on
+trigger: model_decision
+description: "Apply these when writing code where user and developer feeling matter"
 ---
 
 - Consider how will user use the project: should not how have complex instructions and hidden state machines

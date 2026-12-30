@@ -1,0 +1,9 @@
+{
+  "name": "chlstack-game",
+  "displayName": "CHL Stack - Game",
+  "description": "CHL's stack for game dev.",
+  "version": "1.0.0",
+  "author": { "name": "LamHo220" },
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

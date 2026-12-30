@@ -1,0 +1,4 @@
+- Frontend design
+- Architecture 
+- Trustworthy of the change
+- Alignment of the ticket

@@ -38,3 +38,4 @@ Some of the skills and mcps are used or copied (and modified) from the following
 - https://github.com/Bndrwe/bob
 - https://x.com/trq212/status/2136923689232855137
 - https://x.com/poteto/status/2126754224843473374
+- https://x.com/gognaa/status/2137959034422776174
